@@ -345,3 +345,4 @@ This document lists various gesture options available for controlling slides, wi
 - Index finger pointing
 - Hand wave
 
+
